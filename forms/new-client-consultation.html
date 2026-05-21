@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Client Consultation Form | Hair Salon Template</title>
+    <meta name="description" content="Free digital new client consultation form for hair salons. Collect hair history, allergies, and style preferences online. Mobile-friendly template.">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #1a1a1a; background: #faf8f5; }
+        .container { max-width: 700px; margin: 0 auto; padding: 20px; }
+        .header { text-align: center; padding: 30px 0; margin-bottom: 30px; }
+        .header h1 { font-size: 1.6rem; margin-bottom: 5px; color: #2c1810; }
+        .header p { color: #8b6f5e; font-size: 0.9rem; }
+        .salon-name { font-size: 1rem; font-weight: 600; color: #2c1810; margin-bottom: 5px; letter-spacing: 1px; text-transform: uppercase; }
+        .section { background: white; border-radius: 16px; padding: 25px; margin-bottom: 20px; box-shadow: 0 2px 12px rgba(44,24,16,0.06); border: 1px solid #f0ebe6; }
+        .section h2 { font-size: 1.05rem; margin-bottom: 15px; color: #2c1810; border-bottom: 1px solid #f0ebe6; padding-bottom: 10px; }
+        .form-group { margin-bottom: 15px; }
+        .form-group label { display: block; font-weight: 500; margin-bottom: 5px; font-size: 0.88rem; color: #4a3728; }
+        .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 11px 14px; border: 1px solid #e0d6ce; border-radius: 10px; font-size: 1rem; background: #fdfcfb; }
+        .form-group input:focus, .form-group textarea:focus, .form-group select:focus { outline: none; border-color: #8b6f5e; background: white; }
+        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+        .checkbox-group { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px; }
+        .checkbox-group input[type="checkbox"] { width: auto; margin-top: 4px; accent-color: #8b6f5e; }
+        .checkbox-group label { font-weight: 400; font-size: 0.85rem; color: #4a3728; }
+        .radio-group label { display: flex; align-items: center; gap: 8px; font-weight: 400; font-size: 0.88rem; padding: 6px 0; color: #4a3728; }
+        .radio-group input[type="radio"] { width: auto; accent-color: #8b6f5e; }
+        .btn-submit { width: 100%; padding: 14px; background: #2c1810; color: white; border: none; border-radius: 10px; font-size: 1rem; font-weight: 600; cursor: pointer; }
+        .btn-submit:hover { background: #4a3728; }
+        .required { color: #c0392b; }
+        .note { font-size: 0.8rem; color: #8b6f5e; margin-top: 5px; font-style: italic; }
+        @media (max-width: 600px) { .form-row { grid-template-columns: 1fr; } }
+        .footer { text-align: center; padding: 20px; color: #8b6f5e; font-size: 0.8rem; }
+        .footer a { color: #4a3728; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <p class="salon-name">[YOUR SALON NAME]</p>
+            <h1>New Client Consultation Form</h1>
+            <p>Welcome! Please fill this out before your first visit so we can give you the best experience.</p>
+        </div>
+
+        <div class="section">
+            <h2>About You</h2>
+            <div class="form-row">
+                <div class="form-group"><label>First Name <span class="required">*</span></label><input type="text" required></div>
+                <div class="form-group"><label>Last Name <span class="required">*</span></label><input type="text" required></div>
+            </div>
+            <div class="form-row">
+                <div class="form-group"><label>Phone <span class="required">*</span></label><input type="tel" required></div>
+                <div class="form-group"><label>Email</label><input type="email"></div>
+            </div>
+            <div class="form-group"><label>How did you find us?</label>
+                <select><option value="">Select...</option><option>Instagram</option><option>Google Search</option><option>Friend/Family Referral</option><option>Walk-by</option><option>Yelp</option><option>Facebook</option><option>TikTok</option><option>Other</option></select>
+            </div>
+            <div class="form-group"><label>If referred, by whom?</label><input type="text" placeholder="Referral name (for our referral program)"></div>
+        </div>
+
+        <div class="section">
+            <h2>Your Hair History</h2>
+            <div class="form-group"><label>What is your natural hair color?</label><input type="text" placeholder="e.g., Medium brown, dark blonde"></div>
+            <div class="form-group"><label>Current hair color/treatment</label><input type="text" placeholder="e.g., Balayage, all-over color, virgin hair"></div>
+            <div class="form-group"><label>When was your last salon visit?</label>
+                <select><option value="">Select...</option><option>Less than 6 weeks ago</option><option>6-12 weeks ago</option><option>3-6 months ago</option><option>6-12 months ago</option><option>Over a year ago</option><option>First time at any salon</option></select>
+            </div>
+            <div class="form-group"><label>Have you had any of these in the past 12 months?</label>
+                <div class="checkbox-group"><input type="checkbox"><label>Hair color/highlights</label></div>
+                <div class="checkbox-group"><input type="checkbox"><label>Bleach/lightening</label></div>
+                <div class="checkbox-group"><input type="checkbox"><label>Perm or relaxer</label></div>
+                <div class="checkbox-group"><input type="checkbox"><label>Keratin/smoothing treatment</label></div>
+                <div class="checkbox-group"><input type="checkbox"><label>Extensions (tape, sew-in, fusion)</label></div>
+                <div class="checkbox-group"><input type="checkbox"><label>Box dye (at-home color)</label></div>
+                <div class="checkbox-group"><input type="checkbox"><label>Henna</label></div>
+            </div>
+            <div class="form-group"><label>Any previous bad experiences we should know about?</label><textarea rows="2" placeholder="e.g., Color came out too dark, breakage from bleach, etc."></textarea></div>
+        </div>
+
+        <div class="section">
+            <h2>Health & Allergies</h2>
+            <div class="form-group"><label>Do you have any of the following?</label>
+                <div class="checkbox-group"><input type="checkbox"><label>Sensitive scalp</label></div>
+                <div class="checkbox-group"><input type="checkbox"><label>Scalp conditions (psoriasis, eczema, dermatitis)</label></div>
+                <div class="checkbox-group"><input type="checkbox"><label>Allergies to hair products or dyes</label></div>
+                <div class="checkbox-group"><input type="checkbox"><label>Currently pregnant or nursing</label></div>
+                <div class="checkbox-group"><input type="checkbox"><label>Recent surgery or medical treatment</label></div>
+                <div class="checkbox-group"><input type="checkbox"><label>Hair loss or thinning</label></div>
+            </div>
+            <div class="form-group"><label>Any allergies we should know about?</label><input type="text" placeholder="e.g., Latex, PPD, fragrances, metals"></div>
+            <p class="note">If you're getting color, we may need to do a patch test 48 hours before your appointment.</p>
+        </div>
+
+        <div class="section">
+            <h2>What Are You Looking For Today?</h2>
+            <div class="form-group"><label>Service(s) you're interested in <span class="required">*</span></label>
+                <div class="checkbox-group"><input type="checkbox"><label>Haircut / Trim</label></div>
+                <div class="checkbox-group"><input type="checkbox"><label>Color (all-over, root touch-up)</label></div>
+                <div class="checkbox-group"><input type="checkbox"><label>Highlights / Balayage / Foils</label></div>
+                <div class="checkbox-group"><input type="checkbox"><label>Blowout / Styling</label></div>
+                <div class="checkbox-group"><input type="checkbox"><label>Keratin / Smoothing Treatment</label></div>
+                <div class="checkbox-group"><input type="checkbox"><label>Extensions</label></div>
+                <div class="checkbox-group"><input type="checkbox"><label>Deep Conditioning / Treatment</label></div>
+                <div class="checkbox-group"><input type="checkbox"><label>Color Correction</label></div>
+                <div class="checkbox-group"><input type="checkbox"><label>Other (please describe below)</label></div>
+            </div>
+            <div class="form-group"><label>Describe your ideal result</label><textarea rows="3" placeholder="What do you want your hair to look like? Feel free to describe or mention celebrity/Pinterest references..."></textarea></div>
+            <div class="form-group"><label>Do you have reference photos?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="photos" value="yes"> Yes, I'll bring them to my appointment</label>
+                    <label><input type="radio" name="photos" value="send"> Yes, I'll send them via text/email</label>
+                    <label><input type="radio" name="photos" value="no"> No, I'd like my stylist's recommendation</label>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Your Lifestyle</h2>
+            <div class="form-group"><label>How much time do you spend on your hair daily?</label>
+                <select><option value="">Select...</option><option>5 minutes or less (wash and go)</option><option>10-15 minutes</option><option>20-30 minutes</option><option>30+ minutes (I enjoy styling)</option></select>
+            </div>
+            <div class="form-group"><label>How often do you want to visit the salon?</label>
+                <select><option value="">Select...</option><option>Every 4-6 weeks</option><option>Every 6-8 weeks</option><option>Every 8-12 weeks</option><option>A few times a year</option></select>
+            </div>
+            <div class="form-group"><label>Budget comfort level for today's service</label>
+                <select><option value="">Select...</option><option>Under $100</option><option>$100 - $200</option><option>$200 - $350</option><option>$350 - $500</option><option>$500+</option><option>Whatever it takes!</option></select>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Anything Else?</h2>
+            <div class="form-group"><label>Notes, questions, or concerns for your stylist</label><textarea rows="3" placeholder="Anything else we should know to make your visit perfect..."></textarea></div>
+        </div>
+
+        <button class="btn-submit">Submit Consultation Form</button>
+
+        <div class="footer">
+            <p>Powered by <a href="https://www.apollyx.com">Apollyx</a> — Free digital forms for salons & beauty professionals</p>
+        </div>
+    </div>
+</body>
+</html>
